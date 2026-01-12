@@ -21,3 +21,7 @@ docker setup:
   * ACCESS_TOKEN_SECRET=m9rc3RG62qBD
   * REFRESH_TOKEN_SECRET=sv7nrRUL189T
 
+* mqtt-admin-creds:
+  * user=admin
+  * password=Ejp690jzYTaJ
+
