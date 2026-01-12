@@ -9,4 +9,7 @@ docker setup:
 * db
   * POSTGRES_USER=default
   * POSTGRES_PASSWORD=55xV0sHony9G
+* backend
+  * ACCESS_TOKEN_SECRET=m9rc3RG62qBD
+  * REFRESH_TOKEN_SECRET=sv7nrRUL189T
 
